@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pareto — Research Participants</title>
+    <link rel="stylesheet" href="shared.css" />
+</head>
+<body>
+    <main class="container">
+        <a href="index.html" class="back">&larr; Back</a>
+        <h1>Be a research participant</h1>
+        <p class="subtitle">Help us study how people use AI in their work and daily life.</p>
+
+        <form id="participants-form">
+            <div class="field">
+                <label for="full_name">Full name</label>
+                <input type="text" id="full_name" name="full_name" required />
+            </div>
+
+            <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required />
+            </div>
+
+            <div class="field">
+                <label for="occupation">Occupation</label>
+                <input type="text" id="occupation" name="occupation" required />
+            </div>
+
+            <div class="field">
+                <label for="ai_usage">How often do you use AI tools?</label>
+                <select id="ai_usage" name="ai_usage" required>
+                    <option value="">Select...</option>
+                    <option>Daily</option>
+                    <option>Several times a week</option>
+                    <option>Occasionally</option>
+                    <option>Rarely</option>
+                    <option>Never tried</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="topics">Topics you'd be interested in discussing (optional)</label>
+                <textarea id="topics" name="topics"></textarea>
+            </div>
+
+            <button type="submit">Submit</button>
+            <div id="status" class="status"></div>
+        </form>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="shared.js"></script>
+    <script>
+        wireForm("participants-form", "participants");
+    </script>
+</body>
+</html>

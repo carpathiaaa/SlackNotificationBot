@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pareto — Early Access for AI Companies</title>
+    <link rel="stylesheet" href="shared.css" />
+</head>
+<body>
+    <main class="container">
+        <a href="index.html" class="back">&larr; Back</a>
+        <h1>Request early access</h1>
+        <p class="subtitle">For AI companies. Tell us a bit about yourself and we'll reach out.</p>
+
+        <form id="customers-form">
+            <div class="field">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required />
+            </div>
+
+            <div class="field">
+                <label for="work_email">Work email</label>
+                <input type="email" id="work_email" name="work_email" required />
+            </div>
+
+            <div class="field">
+                <label for="company">Company</label>
+                <input type="text" id="company" name="company" required />
+            </div>
+
+            <div class="field">
+                <label for="role">Role</label>
+                <select id="role" name="role" required>
+                    <option value="">Select...</option>
+                    <option>Founder / CEO</option>
+                    <option>CTO / VP Engineering</option>
+                    <option>Product Manager</option>
+                    <option>Engineer / Developer</option>
+                    <option>Researcher / Data Scientist</option>
+                    <option>Designer</option>
+                    <option>Operations</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="company_size">Company size</label>
+                <select id="company_size" name="company_size" required>
+                    <option value="">Select...</option>
+                    <option>1-10</option>
+                    <option>11-50</option>
+                    <option>51-200</option>
+                    <option>201-1000</option>
+                    <option>1000+</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="biggest_challenge">Biggest challenge (optional)</label>
+                <textarea id="biggest_challenge" name="biggest_challenge"></textarea>
+            </div>
+
+            <button type="submit">Submit</button>
+            <div id="status" class="status"></div>
+        </form>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="shared.js"></script>
+    <script>
+        wireForm("customers-form", "customers");
+    </script>
+</body>
+</html>
